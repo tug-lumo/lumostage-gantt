@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-19 17:13 UTC",
-  "count": 151,
+  "updated": "2026-11-19 18:35 UTC",
+  "count": 150,
   "productions": [
     {
       "title": "WATSON - Season 2 [TV Series]",
@@ -3721,32 +3721,6 @@
       "scrapedAt": "2026-11-19"
     },
     {
-      "title": "The Black Tapes [New Media Series]",
-      "company": "Amazon/ MGM",
-      "type": "Series (New Media)",
-      "status": "Rumour",
-      "start": "2027-01-20",
-      "end": "2027-05-04",
-      "rawSchedule": "",
-      "director": "",
-      "productionManager": "Boris Inanov",
-      "unitManager": "",
-      "producer": "Lucy McNulty",
-      "productionCoordinator": "",
-      "locationManager": "",
-      "executiveProducer": "",
-      "email": "",
-      "phone": "",
-      "address": "",
-      "sourceType": "MASTER",
-      "sources": "",
-      "crewList": "",
-      "submitted": false,
-      "needsReview": "",
-      "reviewNotes": "",
-      "scrapedAt": "2026-11-10"
-    },
-    {
       "title": "BLACK TAPES - Season 1 [New Media Series]",
       "company": "BT S1 Productions Inc.",
       "type": "Series (New Media)",
@@ -3763,7 +3737,7 @@
       "executiveProducer": "",
       "email": "bts1.prodoffice@gmail.com",
       "phone": "",
-      "address": "",
+      "address": "4210 Phillips Ave, Burnaby, BC V5A 2X2, Canada",
       "sourceType": "MASTER",
       "sources": "Creative BC, DGC BC",
       "crewList": "",

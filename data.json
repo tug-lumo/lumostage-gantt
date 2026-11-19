@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-10 20:27 UTC",
-  "count": 150,
+  "updated": "2026-11-19 17:13 UTC",
+  "count": 151,
   "productions": [
     {
       "title": "WATSON - Season 2 [TV Series]",
@@ -520,7 +520,7 @@
       "submitted": false,
       "needsReview": "",
       "reviewNotes": "",
-      "scrapedAt": "2026-11-10"
+      "scrapedAt": "2026-11-19"
     },
     {
       "title": "THE MESS WE MADE [TV Movie/New Media]",
@@ -554,8 +554,8 @@
       "type": "Series (New Media)",
       "status": "Active",
       "start": "2026-03-02",
-      "end": "2026-11-27",
-      "rawSchedule": "3/2/2026 - 11/27/2026",
+      "end": "2027-02-22",
+      "rawSchedule": "3/2/2026 - 2/22/2027",
       "director": "",
       "productionManager": "Lynne Bespflug",
       "unitManager": "Zachary Marchand",
@@ -572,7 +572,7 @@
       "submitted": false,
       "needsReview": "",
       "reviewNotes": "",
-      "scrapedAt": "2026-11-10"
+      "scrapedAt": "2026-11-19"
     },
     {
       "title": "HILLCREST ROAD - Season 2",
@@ -1308,8 +1308,8 @@
       "type": "Series (New Media)",
       "status": "Active",
       "start": "2026-05-11",
-      "end": "2026-12-18",
-      "rawSchedule": "5/11/2026 - 12/18/2026",
+      "end": "2026-11-26",
+      "rawSchedule": "5/11/2026 - 11/26/2026",
       "director": "Jason Bourque",
       "productionManager": "Suzan Derkson",
       "unitManager": "",
@@ -1326,7 +1326,7 @@
       "submitted": false,
       "needsReview": "",
       "reviewNotes": "",
-      "scrapedAt": "2026-11-10"
+      "scrapedAt": "2026-11-19"
     },
     {
       "title": "Acting Good - Season 5",
@@ -1881,7 +1881,7 @@
       "status": "Active",
       "start": "2026-06-22",
       "end": "2026-11-25",
-      "rawSchedule": "6/22/2026 - 11/24/2026",
+      "rawSchedule": "6/22/2026 - 11/25/2026",
       "director": "Quincy Paglaro",
       "productionManager": "Jennifer Nick",
       "unitManager": "Jorge Orellana",
@@ -1898,7 +1898,7 @@
       "submitted": false,
       "needsReview": "",
       "reviewNotes": "",
-      "scrapedAt": "2026-11-10"
+      "scrapedAt": "2026-11-19"
     },
     {
       "title": "Runaway",
@@ -2626,7 +2626,7 @@
       "submitted": false,
       "needsReview": "",
       "reviewNotes": "",
-      "scrapedAt": "2026-11-10"
+      "scrapedAt": "2026-11-19"
     },
     {
       "title": "GIRL IN THE STRAITJACKET [TV Movie]",
@@ -2660,8 +2660,8 @@
       "type": "TV Series",
       "status": "Active",
       "start": "2026-08-10",
-      "end": "2026-11-23",
-      "rawSchedule": "Aug 10 2026 - Nov 23 2026",
+      "end": "2026-11-24",
+      "rawSchedule": "Aug 10 2026 - Nov 24 2026",
       "director": "",
       "productionManager": "Florian Halbedl",
       "unitManager": "Tyra Atkins",
@@ -2678,7 +2678,7 @@
       "submitted": false,
       "needsReview": "",
       "reviewNotes": "",
-      "scrapedAt": "2026-11-10"
+      "scrapedAt": "2026-11-19"
     },
     {
       "title": "Extra Credit",
@@ -2886,7 +2886,7 @@
       "submitted": false,
       "needsReview": "",
       "reviewNotes": "",
-      "scrapedAt": "2026-11-10"
+      "scrapedAt": "2026-11-19"
     },
     {
       "title": "LETTER TO SANTA [TV Movie]",
@@ -2990,7 +2990,7 @@
       "submitted": false,
       "needsReview": "",
       "reviewNotes": "",
-      "scrapedAt": "2026-11-10"
+      "scrapedAt": "2026-11-19"
     },
     {
       "title": "Houseboat [Feature Lb]",
@@ -3045,32 +3045,6 @@
       "scrapedAt": "2026-09-08"
     },
     {
-      "title": "CHANGE OF HEART - Season 1 [TV Series]",
-      "company": "BCNE Change of Heart Productions Inc.",
-      "type": "TV Series",
-      "status": "Active",
-      "start": "2026-09-21",
-      "end": "2026-12-02",
-      "rawSchedule": "9/28/2026 - 12/2/2026",
-      "director": "",
-      "productionManager": "Ines Eisses",
-      "unitManager": "",
-      "producer": "Ian Smith",
-      "productionCoordinator": "Sophie Lewis",
-      "locationManager": "John Alexander",
-      "executiveProducer": "Gemma Martini",
-      "email": "cohprodoffice@gmail.com",
-      "phone": "(604) 532-0022",
-      "address": "",
-      "sourceType": "MASTER",
-      "sources": "ACFC West, Creative BC, DGC BC",
-      "crewList": "",
-      "submitted": false,
-      "needsReview": "",
-      "reviewNotes": "",
-      "scrapedAt": "2026-11-10"
-    },
-    {
       "title": "CHALK IT UP TO LOVE [TV Movie]",
       "company": "CIU Productions Inc.",
       "type": "TV Movie",
@@ -3095,6 +3069,32 @@
       "needsReview": "",
       "reviewNotes": "",
       "scrapedAt": "2026-10-15"
+    },
+    {
+      "title": "CHANGE OF HEART - Season 1 [TV Series]",
+      "company": "BCNE Change of Heart Productions Inc.",
+      "type": "TV Series",
+      "status": "Active",
+      "start": "2026-09-28",
+      "end": "2026-12-02",
+      "rawSchedule": "9/28/2026 - 12/2/2026",
+      "director": "",
+      "productionManager": "Ines Eisses",
+      "unitManager": "",
+      "producer": "Ian Smith",
+      "productionCoordinator": "Sophie Lewis",
+      "locationManager": "John Alexander",
+      "executiveProducer": "Gemma Martini",
+      "email": "cohprodoffice@gmail.com",
+      "phone": "(604) 532-0022",
+      "address": "",
+      "sourceType": "MASTER",
+      "sources": "ACFC West, Creative BC, DGC BC",
+      "crewList": "",
+      "submitted": false,
+      "needsReview": "",
+      "reviewNotes": "",
+      "scrapedAt": "2026-11-19"
     },
     {
       "title": "KITTY SWIPES RIGHT [TV Movie]",
@@ -3175,32 +3175,6 @@
       "scrapedAt": "2026-09-28"
     },
     {
-      "title": "FACTICITY [Feature]",
-      "company": "Facticity Productions BC Inc.",
-      "type": "Feature",
-      "status": "Active",
-      "start": "2026-10-06",
-      "end": "2026-12-07",
-      "rawSchedule": "10/26/2026 - 12/3/2026",
-      "director": "",
-      "productionManager": "Gabriel Zamora",
-      "unitManager": "",
-      "producer": "Adam Hendricks",
-      "productionCoordinator": "Erin M Maguire",
-      "locationManager": "Theresa Bodin",
-      "executiveProducer": "Daniel Bekerman, Jeremy Kulyk, Arielle Boisvert",
-      "email": "facticityproductions@gmail.com",
-      "phone": "(604) 453-4820",
-      "address": "",
-      "sourceType": "MASTER",
-      "sources": "ACFC West, Creative BC, DGC BC",
-      "crewList": "",
-      "submitted": false,
-      "needsReview": "",
-      "reviewNotes": "",
-      "scrapedAt": "2026-11-10"
-    },
-    {
       "title": "SALT AND BONE [Feature]",
       "company": "Salt and Bone Productions Ltd",
       "type": "Feature",
@@ -3253,6 +3227,32 @@
       "scrapedAt": "2026-10-26"
     },
     {
+      "title": "FACTICITY [Feature]",
+      "company": "Facticity Productions BC Inc.",
+      "type": "Feature",
+      "status": "Active",
+      "start": "2026-10-26",
+      "end": "2026-12-03",
+      "rawSchedule": "10/26/2026 - 12/3/2026",
+      "director": "",
+      "productionManager": "Gabriel Zamora",
+      "unitManager": "",
+      "producer": "Adam Hendricks",
+      "productionCoordinator": "Erin M Maguire",
+      "locationManager": "Theresa Bodin",
+      "executiveProducer": "Daniel Bekerman, Jeremy Kulyk, Arielle Boisvert",
+      "email": "facticityproductions@gmail.com",
+      "phone": "(604) 453-4820",
+      "address": "",
+      "sourceType": "MASTER",
+      "sources": "Creative BC, DGC BC, ACFC West",
+      "crewList": "",
+      "submitted": false,
+      "needsReview": "",
+      "reviewNotes": "",
+      "scrapedAt": "2026-11-19"
+    },
+    {
       "title": "Very Young Frankenstein - Season 1 [TV Series]",
       "company": "20th Television for FX Channel",
       "type": "TV Series",
@@ -3267,7 +3267,7 @@
       "productionCoordinator": "Adrian Bojidar",
       "locationManager": "Jina Johnson",
       "executiveProducer": "",
-      "email": "vyfoffice@gmail.com",
+      "email": "vyf.productionoffice@gmail.com",
       "phone": "(604) 983-5100",
       "address": "",
       "sourceType": "MASTER",
@@ -3276,7 +3276,7 @@
       "submitted": false,
       "needsReview": "",
       "reviewNotes": "",
-      "scrapedAt": "2026-11-10"
+      "scrapedAt": "2026-11-19"
     },
     {
       "title": "CURIOUS CATERER 6 [TV Movie]",
@@ -3285,7 +3285,7 @@
       "status": "Active",
       "start": "2026-10-30",
       "end": "2026-11-18",
-      "rawSchedule": "10/30/2026 - 11/18/2026",
+      "rawSchedule": "Oct 30 2026 - Nov 18 2026",
       "director": "Peter Benson",
       "productionManager": "Melissa Crich",
       "unitManager": "",
@@ -3297,38 +3297,12 @@
       "phone": "(236) 429-2056",
       "address": "",
       "sourceType": "MASTER",
-      "sources": "Creative BC, DGC BC",
+      "sources": "DGC BC",
       "crewList": "",
       "submitted": false,
       "needsReview": "",
       "reviewNotes": "",
-      "scrapedAt": "2026-11-10"
-    },
-    {
-      "title": "I'm Not Here to Hurt You - Season 1 [TV Series]",
-      "company": "Blink 49 North Productions",
-      "type": "TV Series",
-      "status": "Active",
-      "start": "2026-11-01",
-      "end": "2027-03-25",
-      "rawSchedule": "11/1/2026 - 3/25/2027",
-      "director": "",
-      "productionManager": "Brad Jubenville",
-      "unitManager": "",
-      "producer": "Tashi Bieler",
-      "productionCoordinator": "Laurie Kean",
-      "locationManager": "Mary Jo Beirnes",
-      "executiveProducer": "David Shore",
-      "email": "nothere1prodoffice@scriptedtv.com",
-      "phone": "(604) 398-4087",
-      "address": "",
-      "sourceType": "MASTER",
-      "sources": "Creative BC, DGC BC",
-      "crewList": "",
-      "submitted": false,
-      "needsReview": "",
-      "reviewNotes": "",
-      "scrapedAt": "2026-11-10"
+      "scrapedAt": "2026-11-19"
     },
     {
       "title": "Icebreaker - Season 1 [New Media Series]",
@@ -3354,7 +3328,7 @@
       "submitted": false,
       "needsReview": "",
       "reviewNotes": "",
-      "scrapedAt": "2026-11-10"
+      "scrapedAt": "2026-11-19"
     },
     {
       "title": "THE AMISH NANNY [TV Movie]",
@@ -3380,7 +3354,7 @@
       "submitted": false,
       "needsReview": "",
       "reviewNotes": "",
-      "scrapedAt": "2026-11-10"
+      "scrapedAt": "2026-11-19"
     },
     {
       "title": "THE BOY IN THE PHOTO [TV Movie]",
@@ -3406,7 +3380,7 @@
       "submitted": false,
       "needsReview": "",
       "reviewNotes": "",
-      "scrapedAt": "2026-11-10"
+      "scrapedAt": "2026-11-19"
     },
     {
       "title": "The End Of The World As We Know It",
@@ -3432,7 +3406,7 @@
       "submitted": false,
       "needsReview": "",
       "reviewNotes": "",
-      "scrapedAt": "2026-11-10"
+      "scrapedAt": "2026-11-19"
     },
     {
       "title": "Hokey Smoke [Feature]",
@@ -3450,15 +3424,15 @@
       "locationManager": "Jendrek Kowalski",
       "executiveProducer": "",
       "email": "hokeysmokeprod@gmail.com",
-      "phone": "(236) 706-5223",
+      "phone": "(604) 628-3000",
       "address": "",
       "sourceType": "MASTER",
-      "sources": "Creative BC, DGC BC",
+      "sources": "Creative BC, DGC BC, ACFC West",
       "crewList": "",
       "submitted": false,
       "needsReview": "",
       "reviewNotes": "",
-      "scrapedAt": "2026-11-10"
+      "scrapedAt": "2026-11-19"
     },
     {
       "title": "BLACK FLY [Feature]",
@@ -3466,7 +3440,7 @@
       "type": "Feature",
       "status": "Active",
       "start": "2026-11-16",
-      "end": "2026-12-15",
+      "end": "2026-12-18",
       "rawSchedule": "11/17/2026 - 12/14/2026",
       "director": "",
       "productionManager": "Priscilla Yeo",
@@ -3476,15 +3450,15 @@
       "locationManager": "Debra Beaudreau",
       "executiveProducer": "",
       "email": "rotprodoffice@gmail.com",
-      "phone": "",
+      "phone": "(604) 379-3304",
       "address": "",
       "sourceType": "MASTER",
-      "sources": "Creative BC, DGC BC",
+      "sources": "ACFC West, Creative BC, DGC BC",
       "crewList": "",
       "submitted": false,
       "needsReview": "",
       "reviewNotes": "",
-      "scrapedAt": "2026-11-10"
+      "scrapedAt": "2026-11-19"
     },
     {
       "title": "POSSESSED! [Feature]",
@@ -3510,7 +3484,7 @@
       "submitted": false,
       "needsReview": "",
       "reviewNotes": "",
-      "scrapedAt": "2026-11-10"
+      "scrapedAt": "2026-11-19"
     },
     {
       "title": "MURDER IN CHRISTMAS TOWN [Feature]",
@@ -3536,7 +3510,7 @@
       "submitted": false,
       "needsReview": "",
       "reviewNotes": "",
-      "scrapedAt": "2026-11-10"
+      "scrapedAt": "2026-11-19"
     },
     {
       "title": "IN THE BASEMENT [Feature]",
@@ -3562,7 +3536,7 @@
       "submitted": false,
       "needsReview": "",
       "reviewNotes": "",
-      "scrapedAt": "2026-11-10"
+      "scrapedAt": "2026-11-19"
     },
     {
       "title": "DANCING WITH THE DEVIL [TV Movie]",
@@ -3588,7 +3562,7 @@
       "submitted": false,
       "needsReview": "",
       "reviewNotes": "",
-      "scrapedAt": "2026-11-10"
+      "scrapedAt": "2026-11-19"
     },
     {
       "title": "SEVEN SISTERS - Season 1 [TV Series]",
@@ -3614,7 +3588,33 @@
       "submitted": false,
       "needsReview": "",
       "reviewNotes": "",
-      "scrapedAt": "2026-11-10"
+      "scrapedAt": "2026-11-19"
+    },
+    {
+      "title": "I'm Not Here to Hurt You - Season 1 [TV Series]",
+      "company": "Blink 49 North Productions",
+      "type": "TV Series",
+      "status": "Active",
+      "start": "2026-12-01",
+      "end": "2027-03-25",
+      "rawSchedule": "12/1/2026 - 3/25/2027",
+      "director": "",
+      "productionManager": "Brad Jubenville",
+      "unitManager": "",
+      "producer": "Tashi Bieler, Robert Petrovicz",
+      "productionCoordinator": "Laurie Kean",
+      "locationManager": "Mary Jo Beirnes",
+      "executiveProducer": "David Shore",
+      "email": "nothere1prodoffice@scriptedtv.com",
+      "phone": "(604) 398-4087",
+      "address": "",
+      "sourceType": "MASTER",
+      "sources": "ACFC West, Creative BC, DGC BC",
+      "crewList": "",
+      "submitted": false,
+      "needsReview": "",
+      "reviewNotes": "",
+      "scrapedAt": "2026-11-19"
     },
     {
       "title": "Obey [Feature]",
@@ -3622,25 +3622,25 @@
       "type": "Feature",
       "status": "Active",
       "start": "2026-12-07",
-      "end": "2027-01-27",
+      "end": "2027-01-28",
       "rawSchedule": "12/7/2026 - 1/27/2027",
       "director": "",
       "productionManager": "Fawn McDonald",
       "unitManager": "",
       "producer": "",
       "productionCoordinator": "Ally Kimura",
-      "locationManager": "",
+      "locationManager": "Greg Astop",
       "executiveProducer": "Arielle Boisvert",
       "email": "obeyprodoffice@gmail.com",
       "phone": "(604) 628-3000",
       "address": "",
       "sourceType": "MASTER",
-      "sources": "Creative BC",
+      "sources": "Creative BC, ACFC West",
       "crewList": "",
       "submitted": false,
       "needsReview": "",
       "reviewNotes": "",
-      "scrapedAt": "2026-11-10"
+      "scrapedAt": "2026-11-19"
     },
     {
       "title": "Fallen - Season 2 [TV Series]",
@@ -3649,24 +3649,24 @@
       "status": "Active",
       "start": "2026-12-07",
       "end": "2027-02-17",
-      "rawSchedule": "Dec 07 2026 - Feb 17 2027",
+      "rawSchedule": "12/7/2026 - 2/17/2027",
       "director": "Matt Hastings",
       "productionManager": "Jamie Lake",
       "unitManager": "",
       "producer": "Jason Fischer, Jenni Baynham, Jason Fischer",
       "productionCoordinator": "Brett Davies",
       "locationManager": "Haley Jenkins",
-      "executiveProducer": "Matt Hastings, Arnie Zipursky, Arnie Zipursky, Suzanne Berger",
+      "executiveProducer": "Matt Hastings, Arnie Zipursky, Arnie Zipursky, Suzanne Berger, Suzanne Berger",
       "email": "fallens2productions@gmail.com",
       "phone": "(604) 398-4111",
       "address": "",
       "sourceType": "MASTER",
-      "sources": "DGC BC",
+      "sources": "Creative BC, DGC BC",
       "crewList": "",
       "submitted": false,
       "needsReview": "",
       "reviewNotes": "",
-      "scrapedAt": "2026-11-10"
+      "scrapedAt": "2026-11-19"
     },
     {
       "title": "Hexagram [Feature]",
@@ -3692,7 +3692,7 @@
       "submitted": false,
       "needsReview": "",
       "reviewNotes": "",
-      "scrapedAt": "2026-11-10"
+      "scrapedAt": "2026-11-19"
     },
     {
       "title": "Arrivals: A New Manifest Mystery - Season 1 [New Media Series]",
@@ -3718,7 +3718,7 @@
       "submitted": false,
       "needsReview": "",
       "reviewNotes": "",
-      "scrapedAt": "2026-11-10"
+      "scrapedAt": "2026-11-19"
     },
     {
       "title": "The Black Tapes [New Media Series]",
@@ -3745,6 +3745,32 @@
       "needsReview": "",
       "reviewNotes": "",
       "scrapedAt": "2026-11-10"
+    },
+    {
+      "title": "BLACK TAPES - Season 1 [New Media Series]",
+      "company": "BT S1 Productions Inc.",
+      "type": "Series (New Media)",
+      "status": "Active",
+      "start": "2027-01-20",
+      "end": "2027-05-04",
+      "rawSchedule": "1/20/2027 - 5/4/2027",
+      "director": "",
+      "productionManager": "Chris Rudolph",
+      "unitManager": "",
+      "producer": "Boris Ivanov",
+      "productionCoordinator": "Lei Leng Ong",
+      "locationManager": "",
+      "executiveProducer": "",
+      "email": "bts1.prodoffice@gmail.com",
+      "phone": "",
+      "address": "",
+      "sourceType": "MASTER",
+      "sources": "Creative BC, DGC BC",
+      "crewList": "",
+      "submitted": false,
+      "needsReview": "",
+      "reviewNotes": "",
+      "scrapedAt": "2026-11-19"
     },
     {
       "title": "ALPHABET SOUP",
@@ -3775,7 +3801,7 @@
     {
       "title": "Toast - Season 1 [New Media Series]",
       "company": "Amazon",
-      "type": "TV Series",
+      "type": "Series (New Media)",
       "status": "Active",
       "start": "2027-02-16",
       "end": "2027-08-16",
@@ -3796,7 +3822,7 @@
       "submitted": false,
       "needsReview": "",
       "reviewNotes": "",
-      "scrapedAt": "2026-11-10"
+      "scrapedAt": "2026-11-19"
     },
     {
       "title": "Azores - Season 1 [New Media Series]",
@@ -3848,7 +3874,7 @@
       "submitted": false,
       "needsReview": "",
       "reviewNotes": "",
-      "scrapedAt": "2026-11-10"
+      "scrapedAt": "2026-11-19"
     },
     {
       "title": "The Innocent [New Media Series]",
@@ -3874,7 +3900,7 @@
       "submitted": false,
       "needsReview": "",
       "reviewNotes": "",
-      "scrapedAt": "2026-11-10"
+      "scrapedAt": "2026-11-19"
     },
     {
       "title": "Coven Academy - Season 2 [TV Series]",
@@ -3900,7 +3926,7 @@
       "submitted": false,
       "needsReview": "",
       "reviewNotes": "",
-      "scrapedAt": "2026-11-10"
+      "scrapedAt": "2026-11-19"
     }
   ]
 }
